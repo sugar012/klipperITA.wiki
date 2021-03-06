@@ -5,3 +5,5 @@
 [PREPARAZIONE RASPBERRY PI](https://github.com/sugar012/klipperITA/wiki/Main#preparazione-raspberry-pi)
 
 [TVBOX](https://github.com/sugar012/klipperITA/wiki/Main#per-chi-ha-seguito-la-guida-per-tvbox-proseguire-da-questo-punto-in-avanti)
+
+[INSTALLAZIONE KIAUH](https://github.com/sugar012/klipperITA/wiki/Main#installazione-kiauh)
