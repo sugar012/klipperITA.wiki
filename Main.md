@@ -69,19 +69,27 @@ Una Volta inseriti i dati, premere login, apparirà una notifica che ci chiede s
 
 Avremo due schermate, una é il nostro terminale remoto in SSH, l’altra e’ il sFTP (cartelle e dati salvate sul rpi in accesso remoto). Per ora ci interessa il SSH, andiamo a digitare i primi comandi per aggiornare il sistema:
 
-```sudo apt-get update```
+```shell
+sudo apt-get update
+```
 
-```sudo apt-get upgrade```
+```shell
+sudo apt-get upgrade
+```
 
 Ora cambiamo la password di default con una a nostra scelta:
 
-```sudo passwd pi```
+```shell
+sudo passwd pi
+```
 
 Premiamo INVIO, poi digitiamo la nuova password (non c’e’ da preoccuparsi se non viene visualizzato niente nel terminale, e’ una misura di sicurezza).
 
 Una volta finito di scriverla premiamo di nuovo INVIO. Potrebbe venire richiesta una conferma della password appena inserita, nel caso basta ri-digitarla e premere INVIO.. Una volta fatto riavviamo dando il comando:
 
-```sudo reboot```
+```shell
+sudo reboot
+```
 
 Bitvise ci notificherà della disconnessione avvenuta. Chiudiamo le finestre SSH e sFTP, clicchiamo su logout in basso, quindi cambiamo la password nella casella di testo con quella appena immessa. dopodiché aspettiamo che Bitwise si ricolleghi (in basso verrà notificato). Clicchiamo nuovamente login (dare 1 minuto al RPI per avviarsi) e andiamo sulla console SSH.
 
@@ -91,6 +99,25 @@ Bitvise ci notificherà della disconnessione avvenuta. Chiudiamo le finestre SSH
 A questo punto siamo pronti ad installare Kiauh, il gestore che permette di installare comodamente Klipper, le API Moonraker e una webGUI a nostra scelta come Fluidd.
 
 ### 📢Per chi ha seguito la guida per TVBOX proseguire da questo punto in avanti📢
+
+INSTALLAZIONE KIAUH
+
+Prepariamoci ad installare Kiauh con il comando:
+
+```shell
+sudo apt-get install git -y
+```
+
+Successivamente installare Kiauh digitando nella console le seguenti righe (comandi separati):
+
+```shell
+cd ~
+git clone https://github.com/th33xitus/kiauh.git
+./kiauh/kiauh.sh
+```
+
+A questo punto si aprira’ l’interfaccia di Kiauh:
+
 
 
 
