@@ -100,7 +100,7 @@ A questo punto siamo pronti ad installare Kiauh, il gestore che permette di inst
 
 ### 📢Per chi ha seguito la guida per TVBOX proseguire da questo punto in avanti📢
 
-INSTALLAZIONE KIAUH
+## INSTALLAZIONE KIAUH
 
 Prepariamoci ad installare Kiauh con il comando:
 
